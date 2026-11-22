@@ -353,7 +353,7 @@
             <NoWarn>0</NoWarn>
             <uSurpInc>0</uSurpInc>
             <useXO>0</useXO>
-            <ClangAsOpt>1</ClangAsOpt>
+            <ClangAsOpt>4</ClangAsOpt>
             <VariousControls>
               <MiscControls></MiscControls>
               <Define></Define>
@@ -899,7 +899,7 @@
                 <NoWarn>2</NoWarn>
                 <uSurpInc>2</uSurpInc>
                 <useXO>2</useXO>
-                <ClangAsOpt>1</ClangAsOpt>
+                <ClangAsOpt>0</ClangAsOpt>
                 <VariousControls>
                   <MiscControls></MiscControls>
                   <Define></Define>
@@ -2039,6 +2039,21 @@
               <FileType>1</FileType>
               <FilePath>..\BSP\OWDG\WDOG.c</FilePath>
             </File>
+            <File>
+              <FileName>HrAlgorythm.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\BSP\EM7028\HrAlgorythm.c</FilePath>
+            </File>
+            <File>
+              <FileName>user_Queue.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\BSP\EM7028\user_Queue.c</FilePath>
+            </File>
+            <File>
+              <FileName>em70x8.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\BSP\EM7028\em70x8.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -2102,7 +2117,7 @@
                 <NoWarn>2</NoWarn>
                 <uSurpInc>2</uSurpInc>
                 <useXO>2</useXO>
-                <ClangAsOpt>1</ClangAsOpt>
+                <ClangAsOpt>0</ClangAsOpt>
                 <VariousControls>
                   <MiscControls></MiscControls>
                   <Define></Define>
@@ -3574,14 +3589,5 @@
     </components>
     <files/>
   </RTE>
-
-  <LayerInfo>
-    <Layers>
-      <Layer>
-        <LayName>watch</LayName>
-        <LayPrjMark>1</LayPrjMark>
-      </Layer>
-    </Layers>
-  </LayerInfo>
 
 </Project>

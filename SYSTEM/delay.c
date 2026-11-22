@@ -15,6 +15,7 @@ void delay_us(uint32_t xus)
     uint32_t tcnt = 0;
     uint32_t reload = SysTick->LOAD;
     //这里设置*100是因为这个是systemCoreClock为100MHZ
+    //1/100MHZ = 0.01us,systick每走一个tick就是0.01us所以需要100次才是1us
     ticks = xus * 100;
     told = SysTick->VAL;
     while(1)
