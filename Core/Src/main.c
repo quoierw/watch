@@ -37,6 +37,7 @@
 #include "../../BSP/BL24C02/DataSave.h"
 #include "../../BSP/KT6328/KT6328.h"
 #include "../../BSP/SPL06_001/SPL06_001.h"
+#include "../../BSP/MPU6050/mpu6050.h"
 #include "../../SYSTEM/delay.h"
 #include "../../LVGL/lvgl/lvgl.h"
 #include "../../LVGL/lvgl/src/porting/lv_port_disp.h"

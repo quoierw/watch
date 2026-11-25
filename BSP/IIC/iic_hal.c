@@ -126,7 +126,12 @@ uint8_t IIC_WriteOneByte(iic_bus_t *bus, uint8_t addr, uint8_t reg, uint8_t data
     IIC_RecAck(bus);
 
     IIC_SendByte(bus, data);
-    IIC_RecAck(bus);
+
+    if(1 == IIC_RecAck(bus))
+    {
+        IIC_Stop(bus);
+        return 1;
+    }
 
     IIC_Stop(bus);
     return 0;
@@ -150,9 +155,12 @@ uint8_t IIC_WriteMultiByte(iic_bus_t *bus, uint8_t addr, uint8_t reg, uint16_t l
     for(i = 0; i < length; i++)
     {
         IIC_SendByte(bus, data[i]);
-        IIC_RecAck(bus);
+        if(1 == IIC_RecAck(bus))
+        {
+            IIC_Stop(bus);
+            return 1;
+        }
     }
-
     IIC_Stop(bus);
     return 0;
 
