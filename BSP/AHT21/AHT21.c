@@ -47,7 +47,7 @@ static uint8_t AHT21_ReadMultiByte(iic_bus_t *bus, uint8_t addr, uint8_t length,
 }
 
 
-void AHT21_Init(void)
+uint8_t AHT21_Init(void)
 {
     uint8_t recVal;
     uint8_t tempDATA[] = {0x08, 0x00};
@@ -62,6 +62,7 @@ void AHT21_Init(void)
       IIC_WriteMultiByte(&AHT21_bus, AHT21_Device_Addr, 0XBE, 2, tempDATA);
       delay_ms(10);
     }
+    return 0;
 }
 
 uint8_t AHT21_Read(float *humi, float *temp)
@@ -88,5 +89,5 @@ uint8_t AHT21_Read(float *humi, float *temp)
     data |= (uint32_t)recArry[5];
     *temp = (data * 200.0f / (1<<20)) - 50;
     
-    
+    return 0;
 }

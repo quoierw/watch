@@ -6,7 +6,7 @@
 
 #define AHT21_Device_Addr 0x38
 
-void AHT21_Init(void);
+uint8_t AHT21_Init(void);
 
 uint8_t AHT21_Read(float *humi, float *temp);
 
