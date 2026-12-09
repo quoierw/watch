@@ -22,8 +22,7 @@
 #include "stm32f4xx_it.h"
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-#include "../../LVGL/lvgl/src/hal/lv_hal_tick.h"
-
+#include "../../User/Tasks/Inc/user_TaskInit.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -43,7 +42,7 @@
 
 /* Private variables ---------------------------------------------------------*/
 /* USER CODE BEGIN PV */
-
+uint8_t HardInt_receive_str[25];
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -200,7 +199,16 @@ void TIM1_UP_TIM10_IRQHandler(void)
 void USART1_IRQHandler(void)
 {
   /* USER CODE BEGIN USART1_IRQn 0 */
-
+    if(__HAL_UART_GET_FLAG(&huart1, UART_FLAG_IDLE) != RESET)
+    {
+        if(HardIntEventHandle != NULL)
+        {
+            osEventFlagsSet(HardFault_Handler, HARDINT_EVENT_UART);
+        }
+        __HAL_UART_CLEAR_FLAG(&huart1, UART_FLAG_IDLE);
+        HAL_UART_DMAStop(&huart1);
+        HAL_UART_Receive_DMA(&huart1, HardInt_receive_str, 25);
+    }
   /* USER CODE END USART1_IRQn 0 */
   HAL_UART_IRQHandler(&huart1);
   /* USER CODE BEGIN USART1_IRQn 1 */

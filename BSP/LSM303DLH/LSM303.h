@@ -18,7 +18,7 @@
 #define	LSM303_IRA_REG_M					0x0A	//R
 #define	LSM303_IRB_REG_M					0x0B	//R
 #define	LSM303_IRC_REG_M					0x0C	//R
-	
+
 //加速度
 #define	LSM303_CTRL_REG1_A					0x20	//RW
 #define	LSM303_CTRL_REG2_A					0x21	//RW

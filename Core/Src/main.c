@@ -47,7 +47,6 @@
 #include "string.h"
 #include "stdio.h"
 /* USER CODE END Includes */
-
 /* Private typedef -----------------------------------------------------------*/
 /* USER CODE BEGIN PTD */
 
@@ -66,7 +65,6 @@
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
-extern TIM_HandleTypeDef        htim1;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -116,23 +114,21 @@ int main(void)
   MX_ADC1_Init();
   MX_RTC_Init();
   /* USER CODE BEGIN 2 */
-	TIM1_CH3N_PWM_Init();
-	__HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_3, 0);
 
-    key_init();
-  delay_init();
-  SPL_init();
-  #if !SOFTWARE_SPI
-    lcd_openLight();
-    lcd_setLight(100);
-  #endif
-	lcd_init();
-	lcd_clearScreen(BLACK);
+//     key_init();
+//   delay_init();
+//   SPL_init();
+//   #if !SOFTWARE_SPI
+//     lcd_openLight();
+//     lcd_setLight(100);
+//   #endif
+// 	lcd_init();
+// 	lcd_clearScreen(BLACK);
 
 	
-    CST816_GPIO_Init();
-    CST816_RESET();
-	AHT21_Init();
+//     CST816_GPIO_Init();
+//     CST816_RESET();
+// 	AHT21_Init();
   /* USER CODE END 2 */
 
   /* Init scheduler */

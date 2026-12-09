@@ -2,6 +2,8 @@
 // #include "../../GUI_App/Screens/Inc/ui_HomePage.h"
 // #include "../../GUI_App/Screens/Inc/ui_MenuPage.h"
 #include "../../../LVGL/lvgl/lvgl.h"
+#include "../../Gui_app/screens/ui_homePage.h"
+#include "../../Gui_app/screens/ui_menuPage.h"
 
 PageStack_t PageStack;
 
@@ -66,10 +68,10 @@ void Page_Back(void) {
 
     if (page_stack_is_empty(&PageStack)) {
         // 如果栈为空，入栈并切换到MenuPage
-        page_stack_push(&PageStack, &Page_Home);
-        page_stack_push(&PageStack, &Page_Menu);
-        Page_Menu.init();
-        lv_scr_load_anim(*Page_Menu.page_obj, LV_SCR_LOAD_ANIM_MOVE_RIGHT, 100, 0, true);
+        // page_stack_push(&PageStack, &Page_Home);
+        // page_stack_push(&PageStack, &Page_Menu);
+        // Page_Menu.init();
+        // lv_scr_load_anim(*Page_Menu.page_obj, LV_SCR_LOAD_ANIM_MOVE_RIGHT, 100, 0, true);
     } else {
         // 切换到上一个页面
         Page_t *previous_page = PageStack.pages[PageStack.top - 1];
@@ -130,7 +132,7 @@ void Page_Load(Page_t *newPage) {
  */
 void Pages_init(void) {
     page_stack_init(&PageStack);
-    page_stack_push(&PageStack, &Page_Home);
-    Page_Home.init();
-    lv_disp_load_scr(*Page_Home.page_obj);
+    page_stack_push(&PageStack, &pageHome);
+    pageHome.init();
+    lv_disp_load_scr(*pageHome.page_obj);
 }

@@ -21,6 +21,7 @@
 #include "tim.h"
 
 /* USER CODE BEGIN 0 */
+//this is for set PB15 PWM , for LED interval 500ms
 void TIM1_CH3N_PWM_Init(void)
 {
     GPIO_InitTypeDef GPIO_InitStruct = {0};

@@ -32,6 +32,7 @@ extern "C" {
 
 /* Exported types ------------------------------------------------------------*/
 /* USER CODE BEGIN ET */
+extern uint8_t HardInt_receive_str[25];
 
 /* USER CODE END ET */
 

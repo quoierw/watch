@@ -57,37 +57,37 @@ extern "C" {
 #endif
 
 #if HW_USE_BLE
-  #include "../../BSP/KT6328/KT6328.h"
+  #include "../../../BSP/KT6328/KT6328.h"
 #endif
 
 #if HW_USE_BAT
-  #include "../../BSP/POWER/power.h"
+  #include "../../../BSP/POWER/power.h"
 #endif
 
 #if HW_USE_LCD
-  #include "../../BSP/LCD/lcd_init.h"
+  #include "../../../BSP/LCD/lcd_init.h"
 #endif
 
 #if HW_USE_IMU
-  #include "../../BSP/MPU6050/mpu6050.h"
-  #include "../../BSP/MPU6050/eMPL/inv_mpu.h"
-  #include "../../BSP/MPU6050/eMPL/inv_mpu_dmp_motion_driver.h"
+  #include "../../../BSP/MPU6050/mpu6050.h"
+  #include "../../../BSP/MPU6050/eMPL/inv_mpu.h"
+  #include "../../../BSP/MPU6050/eMPL/inv_mpu_dmp_motion_driver.h"
 #endif
 
 #if HW_USE_AHT21
-  #include "../../BSP/AHT21/AHT21.h"
+  #include "../../../BSP/AHT21/AHT21.h"
 #endif
 
 #if HW_USE_SPL06
-  #include "../../BSP/SPL06_001/SPL06_001.h"
+  #include "../../../BSP/SPL06_001/SPL06_001.h"
 #endif
 
 #if HW_USE_LSM303
-  #include "../../BSP/LSM303DLH/LSM303.h"
+  #include "../../../BSP/LSM303DLH/LSM303.h"
 #endif
 
 #if HW_USE_EM7028
-    #include "../../BSP/EM7028/em70x8.h"
+    #include "../../../BSP/EM7028/em70x8.h"
 
 #endif
 

@@ -62,8 +62,10 @@ void lv_port_indev_init(void)
     lv_indev_drv_init(&indev_drv);
     indev_drv.type = LV_INDEV_TYPE_POINTER;
     indev_drv.read_cb = touchpad_read;
+    indev_drv.gesture_min_velocity = 1;
+    indev_drv.gesture_limit = 30;
     indev_touchpad = lv_indev_drv_register(&indev_drv);
-
+  
 }
 
 /**********************
@@ -111,10 +113,8 @@ static bool touchpad_is_pressed(void)
 			return true;
 		}
 	}
-    else
-    {
-        return false;
-    }
+    return false;
+
 }
 
 /*Get the x and y coordinates if the touchpad is pressed*/

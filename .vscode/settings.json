@@ -19,5 +19,6 @@
     "C_Cpp.codeAnalysis.exclude": {
         "**/MDK-ARM/output/**": true
     },
-    "C_Cpp.workspaceParsingPriority": "low"
+    "C_Cpp.workspaceParsingPriority": "low",
+    "cmake.sourceDirectory": "E:/Projects/Cubemx_Projects/watch/User/Gui_app"
 }

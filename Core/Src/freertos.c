@@ -25,6 +25,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include "tim.h"
 #include "../../User/Tasks/Inc/user_TaskInit.h"
 /* USER CODE END Includes */
 
@@ -148,6 +149,7 @@ void StartDefaultTask(void *argument)
 {
   /* USER CODE BEGIN StartDefaultTask */
 	static uint8_t flag = 0;
+    TIM1_CH3N_PWM_Init();
   /* Infinite loop */
   for(;;)
   {

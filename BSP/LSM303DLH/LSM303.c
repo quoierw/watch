@@ -95,7 +95,7 @@ unsigned char LSM303DLH_Init()
 	unsigned char retry = 0;
 	
 	LSM303_CLK_ENABLE;
-	IICInit(&LSM303_bus);
+	IIC_Init(&LSM303_bus);
 	
 	for(retry = 0;retry < 3;retry ++)
 	{

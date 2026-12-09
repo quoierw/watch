@@ -337,7 +337,7 @@
             <v6WtE>0</v6WtE>
             <v6Rtti>0</v6Rtti>
             <VariousControls>
-              <MiscControls></MiscControls>
+              <MiscControls>--no_multibyte_chars</MiscControls>
               <Define>USE_HAL_DRIVER,STM32F411xE,NDEBUG</Define>
               <Undefine></Undefine>
               <IncludePath>../Core/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy;../Drivers/CMSIS/Device/ST/STM32F4xx/Include;../Drivers/CMSIS/Include;../Middlewares/Third_Party/FreeRTOS/Source/include;../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2;../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F</IncludePath>
@@ -875,6 +875,134 @@
           </Files>
         </Group>
         <Group>
+          <GroupName>Application/User/Func</GroupName>
+          <Files>
+            <File>
+              <FileName>PageManager.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Func\Src\PageManager.c</FilePath>
+            </File>
+            <File>
+              <FileName>StrCalculate.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Func\Src\StrCalculate.c</FilePath>
+            </File>
+            <File>
+              <FileName>HWDataAccess.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Func\Src\HWDataAccess.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>Application/User/Gui_app</GroupName>
+          <Files>
+            <File>
+              <FileName>ui.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\ui.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_menuPage.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\screens\ui_menuPage.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_envPage.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\screens\ui_envPage.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_aboutPage.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\screens\ui_aboutPage.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_homePage.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\screens\ui_homePage.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>Application/User/Gui_app_font</GroupName>
+          <Files>
+            <File>
+              <FileName>ui_font_HanYiZhongYuanJian30.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\fonts\ui_font_HanYiZhongYuanJian30.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_font_HanYiZhongYuanJian20.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\fonts\ui_font_HanYiZhongYuanJian20.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_font_StepHumiTempHeartLightning30.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\fonts\ui_font_StepHumiTempHeartLightning30.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_font_WifiBlePowerSettingBrightness30.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\fonts\ui_font_WifiBlePowerSettingBrightness30.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_font_rlydmbznzjsqgyhjwdttf30.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\fonts\ui_font_rlydmbznzjsqgyhjwdttf30.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_font_WifiBlePowerSettingBrightness34.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\fonts\ui_font_WifiBlePowerSettingBrightness34.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_font_HanYiZhongYuanJian18.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\fonts\ui_font_HanYiZhongYuanJian18.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_font_StepHumiTempHeartLightning28.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\fonts\ui_font_StepHumiTempHeartLightning28.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_font_StepHumiTempHeartLightning16.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\fonts\ui_font_StepHumiTempHeartLightning16.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_font_HanYiZhongYuanJian100.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\fonts\ui_font_HanYiZhongYuanJian100.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_font_HanYiZhongYuanJian80.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\fonts\ui_font_HanYiZhongYuanJian80.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_font_HanYiZhongYuanJian48.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\fonts\ui_font_HanYiZhongYuanJian48.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_font_HanYiZhongYuanJian38.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\fonts\ui_font_HanYiZhongYuanJian38.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_font_HanYiZhongYuanJian24.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Gui_app\fonts\ui_font_HanYiZhongYuanJian24.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>Application/User/Gui_app_img</GroupName>
+        </Group>
+        <Group>
           <GroupName>Application/User/Tasks</GroupName>
           <Files>
             <File>
@@ -886,6 +1014,11 @@
               <FileName>user_KeyTask.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\User\Tasks\Src\user_KeyTask.c</FilePath>
+            </File>
+            <File>
+              <FileName>user_HardWareInitTask.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Tasks\Src\user_HardWareInitTask.c</FilePath>
             </File>
           </Files>
         </Group>
@@ -981,6 +1114,11 @@
               <FileName>inv_mpu_dmp_motion_driver.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\BSP\MPU6050\eMPL\inv_mpu_dmp_motion_driver.c</FilePath>
+            </File>
+            <File>
+              <FileName>LSM303.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\BSP\LSM303DLH\LSM303.c</FilePath>
             </File>
           </Files>
         </Group>
