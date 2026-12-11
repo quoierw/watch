@@ -9,7 +9,7 @@
 #ifdef __cplusplus
 extern "C" {
 #endif
-#include "../Func/Inc/PageManager.h"
+#include "../../Func/Inc/PageManager.h"
 
 // SCREEN: ui_homePage
 extern void ui_homePage_screen_init(void);

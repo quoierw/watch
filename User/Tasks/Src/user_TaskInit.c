@@ -1,9 +1,12 @@
 #include "../Inc/user_TaskInit.h"
 #include "../Inc/user_HardWareInitTask.h"
+#include "../Inc/user_KeyTask.h"
+#include "../Inc/user_RenewScreen.h"
+
+
 #include "../../../LVGL/lvgl/lvgl.h"
 
 
-#include "../Inc/user_KeyTask.h"
 
 
 #include "../../BSP/OWDG/WDOG.h"
@@ -38,31 +41,41 @@ const osThreadAttr_t LvHandlerTask_attributes = {
   .priority = (osPriority_t) osPriorityLow,
 };
 
-osThreadId_t keyHTaskHandle;
+osThreadId_t keyTaskHandle;
 const osThreadAttr_t keyTask_attributes = {
   .name = "keyHandle",
   .stack_size = 128 * 1,
   .priority = (osPriority_t) osPriorityNormal,
 };
 
+osThreadId_t ScreenRenewHandle;
+const osThreadAttr_t ScreenRenewHandle_attributes = {
+  .name = "ScreenRenewHandle",
+  .stack_size = 128 * 10,
+  .priority = (osPriority_t) osPriorityLow1,
+};
+
 
 
 osEventFlagsId_t HardIntEventHandle;
-
-
+osMessageQueueId_t Key_MessageQueue;
 
 
 
 void UserTaskInit(void)
 {
+    Key_MessageQueue = osMessageQueueNew(1, 1, NULL);
+
     userHardWareInitTaskHandle = osThreadNew(HardwareInitTask, NULL, &userHardWareInitTask_attributes);
     
     LvHandlerTaskHandle = osThreadNew(LvHandlerTask, NULL, &LvHandlerTask_attributes);
 
     WDOGFeedTaskHandle   = osThreadNew(WDOGFeedTask, NULL, &WDOGFeedTask_attributes);
 
-    keyHTaskHandle = osThreadNew(keyTask, NULL, &keyTask_attributes);
-    
+    keyTaskHandle = osThreadNew(keyTask, NULL, &keyTask_attributes);
+
+    ScreenRenewHandle = osThreadNew(ScrRenewTask, NULL, &ScreenRenewHandle_attributes);
+
 }
 
 
@@ -74,7 +87,6 @@ void LvHandlerTask(void *argument)
 
     while(1)
     {
-
 
         wait = lv_timer_handler();
         if(wait < 1U) wait = 1U; 

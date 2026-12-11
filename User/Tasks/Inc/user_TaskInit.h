@@ -11,6 +11,7 @@
 
 
 extern osEventFlagsId_t HardIntEventHandle;
+extern osMessageQueueId_t Key_MessageQueue;
 
 
 void TaskTickHook(void);

@@ -1020,6 +1020,11 @@
               <FileType>1</FileType>
               <FilePath>..\User\Tasks\Src\user_HardWareInitTask.c</FilePath>
             </File>
+            <File>
+              <FileName>user_RenewScreen.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Tasks\Src\user_RenewScreen.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>

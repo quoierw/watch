@@ -4,7 +4,7 @@
 // Project name: SquareLine_Project
 
 #include "../ui.h"
-#include "../Func/Inc/HWDataAccess.h"
+#include "../../Func/Inc/HWDataAccess.h"
 #include "stdio.h"
 #include "string.h"
 lv_obj_t * ui_homePage = NULL;

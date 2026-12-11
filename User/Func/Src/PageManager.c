@@ -72,6 +72,11 @@ void Page_Back(void) {
         // page_stack_push(&PageStack, &Page_Menu);
         // Page_Menu.init();
         // lv_scr_load_anim(*Page_Menu.page_obj, LV_SCR_LOAD_ANIM_MOVE_RIGHT, 100, 0, true);
+
+        page_stack_push(&PageStack, &pageHome);
+        page_stack_push(&PageStack, &pageMenu);
+        pageMenu.init();
+        lv_scr_load_anim(*pageMenu.page_obj, LV_SCR_LOAD_ANIM_MOVE_RIGHT, 100, 0, true);
     } else {
         // 切换到上一个页面
         Page_t *previous_page = PageStack.pages[PageStack.top - 1];
